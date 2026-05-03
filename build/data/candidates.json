@@ -1,0 +1,32 @@
+[
+  {
+    "candidateName": "Ali",
+    "role": "backend",
+    "finalScore": 71,
+    "fitLevel": "Moderate Fit",
+    "matchedSkills": [
+      "Python",
+      "SQL"
+    ],
+    "missingSkills": [
+      "Java"
+    ],
+    "updatedAt": "2026-04-20T13:04:38.931Z"
+  },
+  {
+    "candidateName": "Ali Khan",
+    "role": "Frontend Developer",
+    "finalScore": 68,
+    "fitLevel": "Moderate Fit",
+    "matchedSkills": [
+      "React",
+      "JavaScript",
+      "CSS",
+      "Git"
+    ],
+    "missingSkills": [
+      "API integration"
+    ],
+    "updatedAt": "2026-04-20T16:02:30.239Z"
+  }
+]
